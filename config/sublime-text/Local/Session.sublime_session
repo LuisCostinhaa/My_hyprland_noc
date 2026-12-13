@@ -1,8 +1,25 @@
 {
 	"file_history":
 	[
-		"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/install.sh",
+		"/home/necrofago/.local/state/noctalia/settings.toml",
+		"/home/necrofago/PKG/My-Projects/My_hyprland_noc/noctalia-config.toml",
+		"/home/necrofago/.local/state/noctalia/plugins/sources/official/repo/.git/config",
+		"/home/necrofago/.local/state/noctalia/.setup-complete",
+		"/home/necrofago/.local/state/noctalia/recently_used.json",
+		"/home/necrofago/.local/state/noctalia/usage_counts.json",
+		"/home/necrofago/.local/state/noctalia/state.toml",
+		"/home/necrofago/.config/noctalia/noctalia-config.toml",
+		"/home/necrofago/.config/noctalia/config.toml",
+		"/home/necrofago/PKG/My-Projects/My_hyprland_noc/copy_files.sh",
+		"/home/necrofago/.config/kitty/kitty.conf",
+		"/home/necrofago/.zshrc",
+		"/home/necrofago/.config/kitty/colors.conf",
+		"/home/necrofago/.config/kitty/themes/noctalia.conf",
+		"/home/necrofago/.config/hypr/noctalia.lua",
 		"/home/necrofago/.config/hypr/hyprland.lua",
+		"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/noctalia-config-2026-12-12.toml",
+		"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/FlatpakInstall.sh",
+		"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/install.sh",
 		"/run/media/necrofago/c4a61249-9512-459a-a66d-bed19f13b8ef/@home/necrofago/PKG/My-Projects/My_hyprland_lua/install.sh",
 		"/home/necrofago/.config/fastfetch/config.jsonc",
 		"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/greetd/config.toml",
@@ -10,10 +27,8 @@
 		"/run/media/necrofago/c4a61249-9512-459a-a66d-bed19f13b8ef/@home/necrofago/PKG/base_install/01_PosInstall",
 		"/home/necrofago/.config/qt5ct/qt5ct.conf",
 		"/home/necrofago/.config/qt6ct/qt6ct.conf",
-		"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/FlatpakInstall.sh",
 		"/home/necrofago/.config/sublime-text/Packages/Theme - Default/Default Dark.sublime-theme",
 		"/home/necrofago/.config/sublime-text/Packages/User/Default Dark.sublime-theme",
-		"/home/necrofago/.config/hypr/noctalia.lua",
 		"/home/necrofago/.config/hypr/colors.lua",
 		"/home/necrofago/.config/hypr/hyprland-gui.lua",
 		"/run/media/necrofago/c4a61249-9512-459a-a66d-bed19f13b8ef/@home/necrofago/.config/hypr/hyprland.lua"
@@ -24,7 +39,7 @@
 	"last_version": 4215,
 	"last_window_id": 4,
 	"log_indexing": false,
-	"next_update_check": 1796763384,
+	"next_update_check": 1797194839,
 	"settings":
 	{
 		"new_window_full_screen": false,
@@ -33,7 +48,7 @@
 		"new_window_position":
 		[
 			0.0,
-			29.0
+			32.0
 		],
 		"new_window_settings":
 		{
@@ -74,23 +89,38 @@
 			},
 			"file_history":
 			[
-				"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/install.sh",
+				"/home/necrofago/.local/state/noctalia/settings.toml",
+				"/home/necrofago/PKG/My-Projects/My_hyprland_noc/noctalia-config.toml",
+				"/home/necrofago/.local/state/noctalia/plugins/sources/official/repo/.git/config",
+				"/home/necrofago/.local/state/noctalia/.setup-complete",
+				"/home/necrofago/.local/state/noctalia/recently_used.json",
+				"/home/necrofago/.local/state/noctalia/usage_counts.json",
+				"/home/necrofago/.local/state/noctalia/state.toml",
+				"/home/necrofago/.config/noctalia/noctalia-config.toml",
+				"/home/necrofago/.config/noctalia/config.toml",
+				"/home/necrofago/PKG/My-Projects/My_hyprland_noc/copy_files.sh",
+				"/home/necrofago/.config/kitty/kitty.conf",
+				"/home/necrofago/.zshrc",
+				"/home/necrofago/.config/kitty/colors.conf",
+				"/home/necrofago/.config/kitty/themes/noctalia.conf",
+				"/home/necrofago/.config/hypr/noctalia.lua",
 				"/home/necrofago/.config/hypr/hyprland.lua",
+				"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/noctalia-config-2026-12-12.toml",
+				"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/FlatpakInstall.sh",
+				"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/install.sh",
 				"/home/necrofago/.config/fastfetch/config.jsonc",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/greetd/config.toml",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/copy_files.sh",
 				"/run/media/necrofago/c4a61249-9512-459a-a66d-bed19f13b8ef/@home/necrofago/PKG/base_install/01_PosInstall",
 				"/home/necrofago/.config/qt5ct/qt5ct.conf",
 				"/home/necrofago/.config/qt6ct/qt6ct.conf",
-				"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/FlatpakInstall.sh",
-				"/home/necrofago/.config/hypr/noctalia.lua",
 				"/home/necrofago/.config/hypr/colors.lua",
 				"/home/necrofago/.config/hypr/hyprland-gui.lua",
 				"/run/media/necrofago/c4a61249-9512-459a-a66d-bed19f13b8ef/@home/necrofago/.config/hypr/hyprland.lua"
 			],
 			"find":
 			{
-				"height": 44.0
+				"height": 47.0
 			},
 			"find_in_files":
 			{
@@ -122,7 +152,7 @@
 			},
 			"incremental_find":
 			{
-				"height": 32.0
+				"height": 35.0
 			},
 			"input":
 			{
@@ -139,7 +169,7 @@
 			"pinned_build_system": "",
 			"replace":
 			{
-				"height": 60.0
+				"height": 66.0
 			},
 			"save_all_on_build": true,
 			"select_file":
@@ -225,23 +255,38 @@
 			},
 			"file_history":
 			[
-				"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/install.sh",
+				"/home/necrofago/.local/state/noctalia/settings.toml",
+				"/home/necrofago/PKG/My-Projects/My_hyprland_noc/noctalia-config.toml",
+				"/home/necrofago/.local/state/noctalia/plugins/sources/official/repo/.git/config",
+				"/home/necrofago/.local/state/noctalia/.setup-complete",
+				"/home/necrofago/.local/state/noctalia/recently_used.json",
+				"/home/necrofago/.local/state/noctalia/usage_counts.json",
+				"/home/necrofago/.local/state/noctalia/state.toml",
+				"/home/necrofago/.config/noctalia/noctalia-config.toml",
+				"/home/necrofago/.config/noctalia/config.toml",
+				"/home/necrofago/PKG/My-Projects/My_hyprland_noc/copy_files.sh",
+				"/home/necrofago/.config/kitty/kitty.conf",
+				"/home/necrofago/.zshrc",
+				"/home/necrofago/.config/kitty/colors.conf",
+				"/home/necrofago/.config/kitty/themes/noctalia.conf",
+				"/home/necrofago/.config/hypr/noctalia.lua",
 				"/home/necrofago/.config/hypr/hyprland.lua",
+				"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/noctalia-config-2026-12-12.toml",
+				"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/FlatpakInstall.sh",
+				"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/install.sh",
 				"/home/necrofago/.config/fastfetch/config.jsonc",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/greetd/config.toml",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/copy_files.sh",
 				"/run/media/necrofago/c4a61249-9512-459a-a66d-bed19f13b8ef/@home/necrofago/PKG/base_install/01_PosInstall",
 				"/home/necrofago/.config/qt5ct/qt5ct.conf",
 				"/home/necrofago/.config/qt6ct/qt6ct.conf",
-				"/home/necrofago/PKG/My-Projects/My_hyprland_Noctalia/FlatpakInstall.sh",
-				"/home/necrofago/.config/hypr/noctalia.lua",
 				"/home/necrofago/.config/hypr/colors.lua",
 				"/home/necrofago/.config/hypr/hyprland-gui.lua",
 				"/run/media/necrofago/c4a61249-9512-459a-a66d-bed19f13b8ef/@home/necrofago/.config/hypr/hyprland.lua"
 			],
 			"find":
 			{
-				"height": 44.0
+				"height": 47.0
 			},
 			"find_in_files":
 			{
@@ -281,7 +326,7 @@
 			],
 			"incremental_find":
 			{
-				"height": 32.0
+				"height": 35.0
 			},
 			"input":
 			{
@@ -322,7 +367,7 @@
 			"project": "",
 			"replace":
 			{
-				"height": 60.0
+				"height": 66.0
 			},
 			"save_all_on_build": true,
 			"select_file":

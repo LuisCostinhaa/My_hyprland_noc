@@ -15,7 +15,7 @@ set -euo pipefail                     # Abort on any failure
 # ──────────────────────────────────────────────────────────────────────
 #  1. Destination path
 # ──────────────────────────────────────────────────────────────────────
-DEST_DIR="$HOME/PKG/My-Projects/My_hyprland_Noctalia"
+DEST_DIR="$HOME/PKG/My-Projects/My_hyprland_noc"
 
 echo "===  Starting backup of configuration files  ==="
 

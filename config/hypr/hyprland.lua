@@ -301,7 +301,8 @@ hl.bind("ALT + return", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + SHIFT + CTRL + p", hl.dsp.exec_cmd("noctalia msg panel-toggle session"))
 hl.bind(mainMod .. " + SHIFT + Q", hl.dsp.exec_cmd(appkill))
 hl.bind(mainMod .. " + SHIFT  + P",hl.dsp.exec_cmd("hyprpicker -a"))
-hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen())   
+hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen())
+hl.bind(mainMod .. " + CTRL  + K",hl.dsp.exec_cmd("noctalia msg settings-toggle"))   
 
 hl.bind("ALT + T", hl.dsp.exec_cmd(fileManager))
 hl.bind("ALT + F", hl.dsp.exec_cmd("firefox"))
@@ -445,6 +446,12 @@ hl.window_rule({
     match = { title = "^(Renomear.*)$|^(Progresso da operação do ficheiro.*)$" },
     float = true,
 })
+
+hl.workspace_rule({ workspace = "1", monitor = "DP-1", persistent = true, default_name = "web" })
+hl.workspace_rule({ workspace = "2", monitor = "DP-1", persistent = true, default_name = "code" })
+hl.workspace_rule({ workspace = "3", monitor = "DP-1", persistent = true, default_name = "chat" })
+hl.workspace_rule({ workspace = "4", monitor = "DP-1", persistent = true, default_name = "game" })
+hl.workspace_rule({ workspace = "5", monitor = "DP-1", persistent = true, default_name = "design" })
 
 -- For Noctalia Color templates
 require("noctalia").apply_theme()
