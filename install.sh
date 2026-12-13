@@ -115,14 +115,14 @@ fi
 [ -f ".zshenv" ] && cp .zshenv ~
 
     #########################   Atualizar pastas locais    ##############################
-#xdg-user-dirs-update
+xdg-user-dirs-update
 tar -xzvf backup-noctalia.tar.gz -C "$HOME"
 
     #########################   Organização da Home do usuário   ##############################
 cd ~
 mkdir -p ISOs PKG/My-Projects
-if [ -d "My_hyprland_lua" ]; then
-    mv My_hyprland_lua PKG/My-Projects/
+if [ -d "My_hyprland_noc" ]; then
+    mv My_hyprland_noc PKG/My-Projects/
 fi
 
 #########################   settings    ##############################
