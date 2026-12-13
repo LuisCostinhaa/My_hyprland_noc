@@ -1,0 +1,124 @@
+{
+    "extends": "Adaptive.sublime-theme",
+    "rules":
+    [
+        {
+            "class": "title_bar",
+            "settings": ["themed_title_bar"],
+            "bg": "#121316",
+            "fg": "#e3e2e5"
+        },
+        {
+            "class": "sidebar_container",
+            "layer0.tint": "#1a1c1e",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "tree_row",
+            "attributes": ["selected"],
+            "layer0.tint": "#333537",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "sidebar_label",
+            "parents": [{"class": "tree_row", "attributes": ["selected"]}],
+            "fg": "#e3e2e5"
+        },
+        {
+            "class": "tabset_control",
+            "layer0.tint": "#1e2022",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "tab_control",
+            "layer0.tint": "#1e2022",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "tab_label",
+            "fg": "#e3e2e5"
+        },
+        {
+            "class": "status_bar",
+            "layer0.tint": "#121316",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "label_control",
+            "parents": [{"class": "status_bar"}],
+            "fg": "#c3c7ce"
+        },
+        {
+            "class": "panel_control",
+            "layer0.tint": "#1a1c1e",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "quick_panel",
+            "layer0.tint": "#292a2c",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "quick_panel_row",
+            "attributes": ["selected"],
+            "layer0.tint": "#333537",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "mini_quick_panel_row",
+            "attributes": ["selected"],
+            "layer0.tint": "#333537",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "quick_panel_label",
+            "fg": "#e3e2e5",
+            "match_fg": "#a9c9f0",
+            "selected_fg": "#e3e2e5",
+            "selected_match_fg": "#a9c9f0"
+        },
+        {
+            "class": "quick_panel_path_label",
+            "fg": "#c3c7ce",
+            "match_fg": "#a9c9f0",
+            "selected_fg": "#c3c7ce",
+            "selected_match_fg": "#a9c9f0"
+        },
+        {
+            "class": "table_row",
+            "attributes": ["selected"],
+            "layer0.tint": "#333537",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "auto_complete_label",
+            "fg": "#e3e2e5",
+            "match_fg": "#a9c9f0",
+            "selected_fg": "#e3e2e5",
+            "selected_match_fg": "#a9c9f0"
+        },
+        {
+            "class": "tool_tip_control",
+            "layer0.tint": "#292a2c",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "tool_tip_label_control",
+            "fg": "#e3e2e5"
+        },
+        {
+            "class": "scroll_bar_control",
+            "layer0.tint": "#121316",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "puck_control",
+            "layer0.tint": "#8d9198",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "grid_layout_control",
+            "border_color": "#43474e"
+        }
+    ]
+}
